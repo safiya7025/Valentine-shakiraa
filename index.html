@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Shakira ❤️</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Arial", sans-serif;
+        background: #ffe6e6;
+        text-align: center;
+        color: #333;
+    }
+    .hero {
+        background: pink;
+        padding: 60px 20px;
+    }
+    h1 {
+        font-size: 3rem;
+        color: #c2185b;
+    }
+    p {
+        font-size: 1.2rem;
+        margin: 10px 0;
+    }
+    #love-btn {
+        padding: 15px 30px;
+        font-size: 1.2rem;
+        background: #e91e63;
+        border: none;
+        color: #fff;
+        margin-top: 20px;
+        cursor: pointer;
+        border-radius: 6px;
+    }
+    #love-btn:hover {
+        background: #ad1457;
+    }
+    #message {
+        margin-top: 30px;
+        font-size: 1.4rem;
+        color: #880e4f;
+    }
+    footer {
+        margin-top: 50px;
+        font-size: 0.9rem;
+        color: #555;
+    }
+</style>
+</head>
+<body>
+
+<div class="hero">
+    <h1>Happy Valentine’s Day, Shakira! ❤️</h1>
+    <p>Here’s something made just for you…</p>
+    <button id="love-btn">Open Your Surprise 💌</button>
+    <div id="message"></div>
+</div>
+
+<footer>
+    <p>Made with 💖 by your boyfriend</p>
+</footer>
+
+<script>
+    const messages = [
+        "You’re the reason I smile every day 😊",
+        "Your laugh is my favorite sound 😍",
+        "Every moment with you is magic ✨",
+        "You’re my best friend and my love 💕",
+        "Forever isn’t enough with you ❤️"
+    ];
+
+    document.getElementById("love-btn").addEventListener("click", () => {
+        const random = Math.floor(Math.random() * messages.length);
+        document.getElementById("message").innerText = messages[random];
+    });
+</script>
+
+</body>
+</html>
